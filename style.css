@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: monospace;
+}
+
+#output a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+#terminal {
+    padding: 20px;
+    height: 100vh;
+}
+
+#output {
+    margin-bottom: 10px;
+}
+
+.input-line {
+    display: flex;
+}
+
+/* input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    width: 100%;
+} */
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+#styled-input {
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    color: #34d399; /* green user text */
+}
+
+input {
+    background: transparent;
+    border: none;
+    color: transparent;
+    caret-color: #34d399;
+    outline: none;
+    width: 100%;
+    font-family: monospace;
+}
